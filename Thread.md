@@ -12,8 +12,8 @@ public class ThreadExtended extends Thread{
     public ThreadExtended(int param){ this.param=param;}
     @Override
     public void run(){
-        // Todo work with param
-        }
+        // TODO work with param
+        
     }
     public String getResult() {
         return result;
@@ -52,3 +52,17 @@ public class ThreadExtended extends Thread{
             }
         }
 ```
+### Run something for ever
+***
+```
+@Override
+    public void run(){
+        // TODO work with param
+        while (!Thread.currentThread().isInterrupted()){
+            // Do Something
+        }
+    }
+```
+### End a thread
+***
+`thread.interrupt();`
