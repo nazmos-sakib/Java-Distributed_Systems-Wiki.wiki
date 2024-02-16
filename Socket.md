@@ -1,3 +1,11 @@
+1. Single threaded server
+ >*  ServerSingleThreaded
+ >*  ClientEachConnectionNew 
+2. multi threaded server
+ >*  ServerMultiThreaded 
+ >*  ClientAlwaysConnected
+
+
 ## Server Single Communication
 ***
 
